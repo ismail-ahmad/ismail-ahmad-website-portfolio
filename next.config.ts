@@ -5,8 +5,6 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
@@ -16,7 +14,7 @@ const nextConfig: NextConfig = {
     },
   },
   output: 'export',
-  basePath: 'ismail-ahmad-website-portfolio',
+  basePath: '/ismail-ahmad-website-portfolio',
   images:{
     unoptimized: true
   }
